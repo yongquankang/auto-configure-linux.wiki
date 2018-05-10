@@ -7,5 +7,5 @@ validate_config(item, val) to check if the item is configured already, if not, w
 make_config invoke "make config" by expect, which will find the matched item to configure value to the specific item just like human interaction.
 ## menuconfig_item
 menuconfig_item invoke "make menuconfig" by expect to parse the string of dependency, slected, type, value etc. After get the dependency string, boolOfString(deps) will return True of False to judge if the dependency is passed or not.
-### If the dependency is failed, the script tries to call do_config for sub-items of the dependency-string to fix the dependency, it goes to the entry again recursively.
+If the dependency is failed, the script tries to call do_config for sub-items of the dependency-string to fix the dependency, it goes to the entry again recursively.
 
